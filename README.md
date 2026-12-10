@@ -6,14 +6,18 @@ A collection of simple extensions for [Bulma 1.0.x](https://bulma.io), re-design
 
 | Component | Summary | Status |
 | :--- | :--- | :--- |
-| [divider](packages/divider) | A Divider Stylesheet for separating content | Ready |
+| [divider](packages/divider) | A Divider Stylesheet for separating content with text, icons, or vertical lines | Ready |
 | [timeline](packages/timeline) | A Timeline Stylesheet for displaying chronological events | Ready |
 | [pageloader](packages/pageloader) | A PageLoader / PageBlocker Stylesheet for loading states | Ready |
-| [ribbon](packages/ribbon) | A Ribbon Stylesheet for displaying tags or labels on containers | Work-In-Progress |
-| [badge](packages/badge) | A Badge Stylesheet for displaying counters or status icons | Work-In-Progress |
-| [accordion](packages/accordion) | An Accordion Stylesheet for collapsible content sections | Work-In-Progress |
-| [carousel](packages/carousel) | A Carousel Stylesheet for cycling through content | Draft |
+| [accordion](packages/accordion) | An Accordion Stylesheet for collapsible content sections | Ready |
+| [badge](packages/badge) | A Badge Stylesheet for highlighting counts, labels, or statuses | Ready |
+| [carousel](packages/carousel) | A Carousel Stylesheet for cycling through images, slides, or any content | Ready |
+| [ribbon](packages/ribbon) | A Ribbon Stylesheet for marking containers with labels or status indicators | Ready |
+| [toast](packages/toast) | A Toast Stylesheet for non-intrusive user notifications | Ready |
+| [checkradio](packages/checkradio) | A CheckRadio Stylesheet for enhanced checkbox and radio button styles | Work-In-Progress |
+| [switch](packages/switch) | A Switch Stylesheet for toggle switches based on standard checkboxes | Work-In-Progress |
 | [pricingtable](packages/pricingtable) | A PricingTable Stylesheet for displaying product plans | Draft |
+| [quickview](packages/quickview) | A QuickView Stylesheet for side panels with additional information or settings | Draft |
 
 ## Credits
 

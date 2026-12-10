@@ -4,13 +4,15 @@
     "description": "A checkradio Stylesheet compatible with Bulma 1.0.x (https://bulma.io)",
     "license": "Apache-2.0",
     "main": "css/checkradio.min.css",
+    "style": "css/checkradio.min.css",
     "sass": "sass/checkradio.scss",
     "scripts": {
         "build:expanded": "sass sass/checkradio.scss css/checkradio.css --load-path=node_modules --quiet-deps --source-map",
         "build:min": "sass sass/checkradio.scss css/checkradio.min.css --load-path=node_modules --quiet-deps --style=compressed --no-source-map",
         "build:demo": "astro build",
         "build": "pnpm run build:expanded && pnpm run build:min && pnpm build:demo",
-        "watch": "sass sass/checkradio.scss css/checkradio.css --watch"
+        "watch": "sass sass/checkradio.scss css/checkradio.css --watch",
+        "prepublishOnly": "pnpm run build:expanded && pnpm run build:min"
     },
     "keywords": [
         "bulma",

@@ -4,13 +4,15 @@
     "description": "An Accordion Stylesheet compatible with Bulma 1.0.x (https://bulma.io)",
     "license": "Apache-2.0",
     "main": "css/accordion.min.css",
+    "style": "css/accordion.min.css",
     "sass": "sass/accordion.scss",
     "scripts": {
         "build:expanded": "sass sass/accordion.scss css/accordion.css --load-path=node_modules --quiet-deps --source-map",
         "build:min": "sass sass/accordion.scss css/accordion.min.css --load-path=node_modules --quiet-deps --style=compressed --no-source-map",
         "build:demo": "astro build",
         "build": "pnpm run build:expanded && pnpm run build:min && pnpm build:demo",
-        "watch": "sass sass/accordion.scss css/accordion.css --watch"
+        "watch": "sass sass/accordion.scss css/accordion.css --watch",
+        "prepublishOnly": "pnpm run build:expanded && pnpm run build:min"
     },
     "keywords": [
         "bulma",

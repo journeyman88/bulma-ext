@@ -4,13 +4,15 @@
     "description": "A PricingTable Stylesheet compatible with Bulma 1.0.x (https://bulma.io)",
     "license": "Apache-2.0",
     "main": "css/pricingtable.min.css",
+    "style": "css/pricingtable.min.css",
     "sass": "sass/pricingtable.scss",
     "scripts": {
         "build:expanded": "sass sass/pricingtable.scss css/pricingtable.css --load-path=node_modules --quiet-deps --source-map",
         "build:min": "sass sass/pricingtable.scss css/pricingtable.min.css --load-path=node_modules --quiet-deps --style=compressed --no-source-map",
         "build:demo": "astro build",
         "build": "pnpm run build:expanded && pnpm run build:min && pnpm build:demo",
-        "watch": "sass sass/pricingtable.scss css/pricingtable.css --watch"
+        "watch": "sass sass/pricingtable.scss css/pricingtable.css --watch",
+        "prepublishOnly": "pnpm run build:expanded && pnpm run build:min"
     },
     "keywords": [
         "bulma",
